@@ -15,3 +15,11 @@ copyBtn.addEventListener("click", function () {
   setTimeout(function () { copyBtn.textContent = "کپی آدرس سرور"; }, 1800);
 });
 });
+
+(function(){
+  var burger=document.getElementById("burger"),nav=document.getElementById("mainNav");
+  if(burger&&nav){burger.addEventListener("click",function(){
+    var open=nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded",open?"true":"false");
+  });}
+})();
